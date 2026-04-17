@@ -4,19 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="22942bf6-bd48-4946-ac8a-f26c4ab468fd" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/TallerJavaColecciones.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/com/david/taller/Categoria.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/com/david/taller/Entrenador.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/com/david/taller/Equipo.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/com/david/taller/Jugador.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/com/david/taller/Main.java" afterDir="false" />
+    <list default="true" id="22942bf6-bd48-4946-ac8a-f26c4ab468fd" name="Changes" comment="Proyecto completo">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -34,6 +23,18 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "davidpuerta06"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/davidpuerta06/taller-java-colecciones.git",
+    "accountId": "dcf26c29-8389-4e38-9296-edaea345b387"
+  }
+}]]></component>
   <component name="ProjectColorInfo"><![CDATA[{
   "associatedIndex": 5
 }]]></component>
@@ -74,11 +75,35 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1776410408676</updated>
-      <workItem from="1776410410162" duration="3242000" />
+      <workItem from="1776410410162" duration="3876000" />
     </task>
+    <task id="LOCAL-00001" summary="Proyecto completo">
+      <option name="closed" value="true" />
+      <created>1776414100093</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1776414100095</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Proyecto completo" />
+    <option name="LAST_COMMIT_MESSAGE" value="Proyecto completo" />
   </component>
 </project>
